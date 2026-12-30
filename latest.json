@@ -1,0 +1,17 @@
+{
+  "version": "2026.12.30.210-85643b1",
+  "commit": "85643b1f",
+  "date": "2026-12-30",
+  "file": "nbt-aa-update.zip",
+  "size": 5898940,
+  "sha256": "1b12872dc86dda0b837817ea6dbed3bb3da32ca25c0cd0b2c2d656acd0a68713",
+  "changes": [
+    "cluster/web: add lane-dx, lane-dy, and lane-scale tuning + live Web UI sliders",
+    "native_service: a phone whose serial number doesn't come at once keeps its entry (497)",
+    "MENU over iDrive's call screen is iDrive's, and a page opened after the camera stays (495)",
+    "cluster: one refusal doesn't put a 6WB on transmission type 4",
+    "native_service: a phone keeps its tick when its serial number comes late (497)",
+    "srm: one derived id only when no place names two (379)",
+    "changelog: the cheaper sound was driven in two F10s, Legacy and CarPlay too (408)"
+  ]
+}
